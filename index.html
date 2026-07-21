@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Projects Hub</title>
+  <meta name="description" content="A public showcase of AI and machine learning projects, organized by type." />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="AI Projects Hub" />
+  <meta property="og:description" content="A public showcase of AI and machine learning projects, organized by type." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-text">
+        <h1 id="site-name">Loading…</h1>
+        <p id="site-headline" class="headline"></p>
+        <p id="site-intro" class="intro"></p>
+        <nav id="site-links" class="header-links" aria-label="Profile links"></nav>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container" id="projects">
+    <section class="controls" aria-label="Filter projects">
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="search"
+          class="search-input"
+          placeholder="Search projects, tech, keywords…"
+          aria-label="Search projects"
+          autocomplete="off"
+        />
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Filter by type"></div>
+    </section>
+
+    <div id="results-meta" class="results-meta" aria-live="polite"></div>
+
+    <div id="hub" class="hub"></div>
+
+    <p id="empty-state" class="empty-state" hidden>
+      No projects match your search. Try a different keyword.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-note"></p>
+      <nav id="footer-links" class="footer-links" aria-label="Profile links"></nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
