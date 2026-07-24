@@ -1,9 +1,11 @@
 name: Deploy to GitHub Pages
 
-# Publishes the site whenever you push to the main branch.
+# Publishes the site whenever you push to your default branch.
 on:
   push:
-    branches: ["main"]
+    branches:
+      - main
+      - claude/ai-projects-display-hub-msrpw2
   workflow_dispatch: # lets you trigger a deploy manually from the Actions tab
 
 permissions:

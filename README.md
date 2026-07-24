@@ -57,12 +57,12 @@ python3 -m http.server 8000
 ## 🌐 Publish it for free with GitHub Pages
 
 A workflow (`.github/workflows/deploy.yml`) auto-publishes the site every time
-you push. To turn it on **once**:
+you push to your default branch. To turn it on **once**:
 
-1. Push this repo to GitHub (the `main` branch).
-2. On GitHub, go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
-4. Done. Every push to `main` republishes the site automatically.
+1. On GitHub, open your repo and go to **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Done. Every push republishes the site automatically — no merge or pull
+   request needed.
 
 Your public URL will be:
 `https://ezraharris385.github.io/Public-Dashboard/`
