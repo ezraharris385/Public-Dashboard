@@ -1,26 +1,30 @@
 /* =============================================================================
- *  SITE SETTINGS — edit your name, headline, and links here.
+ *  SITE SETTINGS — edit your name, positioning line, and links here.
  * ===========================================================================*/
 window.HUB_CONFIG = {
   // Shown large at the top of the page.
   name: "Ezra Harris",
 
-  // A short headline under your name.
-  headline: "AI & Machine Learning Projects",
+  // A short positioning line under your name. One sentence, resume-style.
+  headline: "AI & Machine Learning Portfolio",
 
-  // One or two sentences introducing the hub. This is a public showcase —
-  // visitors can browse and read about each project without needing to run it.
+  // A single sentence that frames the whole page for a visitor.
   intro:
-    "A showcase of the AI and machine learning projects I've built, organized by type. Browse the descriptions below — no setup required.",
+    "A curated look at the AI systems I've designed and built — click any project to see what it does and why it works.",
 
-  // Optional contact / profile links shown in the header and footer.
-  // Add or remove freely. Leave the array empty ( [] ) to hide them.
+  // Optional small meta line (location, focus, availability). Set "" to hide.
+  meta: "Madison, WI · Available for AI / ML roles",
+
+  // Contact / profile links. Add or remove freely; [] hides them.
   links: [
     { label: "Email", url: "mailto:esharris3@wisc.edu" },
     // { label: "GitHub", url: "https://github.com/ezraharris385" },
     // { label: "LinkedIn", url: "https://www.linkedin.com/in/your-handle" },
   ],
 
-  // Text shown in the footer. Set to "" to hide.
-  footerNote: "Built as a public showcase of my AI project portfolio.",
+  // Offer a short guided walkthrough to first-time visitors.
+  tour: true,
+
+  // Footer note. Set "" to hide.
+  footerNote: "Thanks for looking through my work.",
 };
