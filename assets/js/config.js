@@ -13,7 +13,7 @@ window.HUB_CONFIG = {
     "A curated look at the AI systems I've designed and built — click any project to see what it does and why it works.",
 
   // Optional small meta line (location, focus, availability). Set "" to hide.
-  meta: "Madison, WI · Available for AI / ML roles",
+  meta: "",
 
   // Contact / profile links. Add or remove freely; [] hides them.
   links: [
